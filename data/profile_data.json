@@ -1,0 +1,102 @@
+{
+  "nickname": "VĂN NAM",
+  "displayName": "Văn Nam",
+  "followers": "1,6K người theo dõi • 901 đang theo dõi",
+  "bio": "“Happiness is not by chance, but by choice.”",
+  "category": "Người sáng tạo nội dung số",
+  "location": "Bình Phước",
+  "education": [
+    "Trường Cao đẳng Sư phạm Bình Phước",
+    "Trường THPT Đồng Xoài"
+  ],
+  "facebookUrl": "https://www.facebook.com/nam.nghiem.5623",
+  "fanpageUrl": "",
+  "avatar": "./assets/images/avatar.jpg",
+  "cover": "./assets/images/cover.jpg",
+  "gallery": [
+    "./assets/images/post_1.jpg",
+    "./assets/images/post_2.jpg",
+    "./assets/images/post_3.jpg",
+    "./assets/images/post_4.jpg",
+    "./assets/images/post_5.jpg",
+    "./assets/images/post_6.jpg",
+    "./assets/images/post_7.jpg",
+    "./assets/images/post_8.jpg",
+    "./assets/images/post_9.jpg",
+    "./assets/images/post_10.jpg",
+    "./assets/images/post_11.jpg"
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "text": "Lâu lâu chém gió còn tín lắm",
+      "time": "1 tuần",
+      "url": "https://www.facebook.com/nam.nghiem.5623",
+      "images": []
+    },
+    {
+      "id": 2,
+      "text": "Sau một tuần  nắng cháy,Công trình ống tưới đã hoàn thiên,",
+      "time": "5 tuần",
+      "url": "https://www.facebook.com/100014473185296/videos/pcb.2595878740904540/1681328520382767",
+      "images": [
+        "./assets/images/post_1.jpg",
+        "./assets/images/post_2.jpg",
+        "./assets/images/post_3.jpg"
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Tiếp  tục trông mới cùng Văn Nam",
+      "time": "5 tuần",
+      "url": "https://www.facebook.com/nam.nghiem.5623",
+      "images": []
+    },
+    {
+      "id": 4,
+      "text": "Thiêm một mảnh vườn nho nhỏ nữa",
+      "time": "14 tuần",
+      "url": "https://www.facebook.com/photo/",
+      "images": [
+        "./assets/images/post_4.jpg",
+        "./assets/images/post_5.jpg",
+        "./assets/images/post_6.jpg"
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Chúc mừng ông chủ Văn Nam  có em nó  công việc thuận lợi hơn, chúc mừng chúc mừng",
+      "time": "15 tuần",
+      "url": "https://www.facebook.com/100014473185296/videos/pcb.2524795504679531/1861130988193504",
+      "images": [
+        "./assets/images/post_7.jpg",
+        "./assets/images/post_8.jpg"
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Đã xông một lô, còn 3 lô nữa, chúc ông chủ Văn Nam  một mùa mới nhiều khởi sắc",
+      "time": "19 tuần",
+      "url": "https://www.facebook.com/100014473185296/videos/pcb.2501596610332754/1315378247029107",
+      "images": [
+        "./assets/images/post_9.jpg",
+        "./assets/images/post_10.jpg",
+        "./assets/images/post_11.jpg"
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Quen biết anh từ những ngày cây còn nhỏ xíu đến nay khoảng 4 năm rồi . Hôm nay nhìn lại , Queen farm dã từng bước khẳng định vị thế của mình trong nước và bạn bè quốc t… Xem thêm",
+      "time": "21 tuần",
+      "url": "https://www.facebook.com/nam.nghiem.5623",
+      "images": []
+    },
+    {
+      "id": 8,
+      "text": "KHÔNG CÓ GÌ LÀ HOÀN MỸ… Xem thêm",
+      "time": "",
+      "url": "https://www.facebook.com/nam.nghiem.5623",
+      "images": []
+    }
+  ]
+}
